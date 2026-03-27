@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>CMCN | Consejo Mexicano de Cirugía Neurológica</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="brand-lockup">
+        <img src="assets\img\logo.jpeg" alt="Logo CMCN">
+        <h2><span>CMCN</span></h2>
+      </div>
+
+      <div class="menu-icon" id="menuToggle"><i class="fas fa-bars"></i></div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a data-section="inicio">Inicio</a></li>
+        <li class="has-dropdown">
+          <span class="dropdown-trigger">Nosotros <i class="fas fa-chevron-down dropdown-arrow"></i></span>
+          <ul class="dropdown-menu">
+            <li><a data-section="nosotros-quienes">¿Quiénes somos?</a></li>
+            <li><a data-section="nosotros-gobierno">Junta de Gobierno</a></li>
+            <li><a data-section="nosotros-directores">Junta de Directores</a></li>
+
+          </ul>
+        </li>
+        <li><a data-section="certificaciones">Certificaciones</a></li>
+        <li><a data-section="neurocirujanos">Neurocirujanos Certificados</a></li>
+        <li><a id="contactoModalBtn">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ══════════════════════════════════════════════
+       INICIO
+  ══════════════════════════════════════════════ -->
+    <section id="inicio" class="section active-section">
+      <div class="inicio-heading">
+        <h1 class="inicio-title">Consejo Mexicano de Cirugía Neurológica A.C.</h1>
+      </div>
+
+      <!-- BANNER / CARRUSEL -->
+      <div class="hero-slider" id="heroSlider">
+        <!-- Los slides se renderizan dinámicamente desde bannerSlidesData en data.js -->
+        <button class="hero-arrow hero-arrow-left" id="heroPrev" aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+        <button class="hero-arrow hero-arrow-right" id="heroNext" aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
+        <div class="hero-slider-controls">
+          <div class="hero-dots" id="heroDots"></div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom: 1.5rem;">
+        <h2 style="color: var(--verde-profundo);">¿Qué es CMCN?</h2>
+        <br>
+        <p>Es el Consejo Mexicano de Cirugía Neurológica, una Asociación Civil responsable de otorgar la Certificación
+          y/o recertificación de Neurocirugía en los Estados Unidos Mexicanos con el objetivo de avalar la capacidad
+          profesional y actualizar los conocimientos de los neurocirujanos en México.</p>
+        <div class="welcome-message">
+          <div class="welcome-text">
+            <p><span class="subtitulos"><strong>Bienvenido al Consejo Mexicano de Cirugía Neurológica</strong></span><br><br>Como mesa directiva del
+              Consejo Mexicano de Cirugía Neurológica te damos la bienvenida. La neurocirugía es una especialidad de
+              alta exigencia, donde cada decisión tiene implicaciones directas en la vida de los pacientes. Por ello,
+              los procesos de certificación y recertificación no son únicamente un requisito, sino un mecanismo para
+              garantizar que el conocimiento y las habilidades se mantengan vigentes y sean aplicados con rigor. No se
+              trata de cumplir por cumplir, sino de hacer las cosas correctamente y asegurarnos de que así se
+              mantengan.<br><br>El trabajo del Consejo implica revisión por pares, actualización constante de criterios
+              y supervisión de los procesos académicos que respaldan la formación continua. Esto permite asegurar que lo
+              que se valida tenga sustento real, sea reproducible y útil para la práctica profesional, evitando
+              incorporar contenidos que no aporten valor clínico. Asimismo, se mantiene un compromiso firme con el
+              manejo responsable de la información. La confidencialidad de los datos y la integridad de los procesos son
+              parte esencial de la confianza que este Consejo debe garantizar.</p>
+          </div>
+          <div class="welcome-img">
+            <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=320&h=380&fit=crop"
+              alt="CMCN institución médica">
+          </div>
+        </div>
+      </div>
+
+      <!-- CONACEM -->
+      <div class="card conacem-card" style="margin-bottom:1.5rem;">
+        <div class="conacem-header">
+          <span class="conacem-badge"><i class="fas fa-certificate"></i> CONACEM</span>
+          <h3 style="color:var(--verde-profundo);margin:0.8rem 0 0.5rem;">CONACEM en el sistema de salud mexicano</h3>
+        </div>
+        <p>El <strong>Comité Normativo Nacional de Consejos de Especialidades Médicas (CONACEM)</strong> es el organismo
+          encargado de regular y establecer los criterios de calidad para la certificación de médicos especialistas en
+          México. Fundado en 1995, coordina a los distintos Consejos de Especialidades Médicas y garantiza que los
+          procesos de evaluación cumplan con los más altos estándares académicos y éticos del país, siendo reconocido
+          por la Secretaría de Salud como el referente nacional en evaluación de especialistas médicos.</p>
+        <br>
+        <p>El CMCN se rige estrictamente por los <strong>lineamientos establecidos por CONACEM</strong>, lo que
+          garantiza que la certificación en Cirugía Neurológica cumpla con los requisitos nacionales de calidad,
+          transparencia y rigor académico. Como reconocimiento de este cumplimiento, el Consejo cuenta con el
+          <strong>Certificado de Idoneidad</strong> expedido por CONACEM, documento que avala la legitimidad y solidez
+          de sus procesos de certificación ante las instituciones de salud del país.</p>
+        <br>
+        <button class="btn-download" data-doc="idoneidad"><i class="fas fa-certificate"></i> Descargar Certificado de
+          Idoneidad</button>
+      </div>
+
+      <!-- CALENDARIO DE ACTIVIDADES -->
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div class="cal-header">
+          <div class="cal-title-badge"><i class="fas fa-calendar-alt"></i><span>Calendario de Actividades</span></div>
+          <p class="cal-subtitle">Próximas fechas y eventos del Consejo</p>
+        </div>
+        <div class="cal-grid" id="calGrid"></div>
+      </div>
+
+      <div class="card">
+        <h3><i class="fas fa-question-circle"></i> Preguntas frecuentes</h3>
+        <div class="faq-stack">
+          <details class="faq-item">
+            <summary><i class="fas fa-user-md"></i> ¿Quién puede solicitar la certificación?</summary>
+            <p>Neurocirujanos con especialidad concluida, cédula profesional y al menos 2 años de práctica.</p>
+          </details>
+          <details class="faq-item">
+            <summary><i class="fas fa-calendar-alt"></i> ¿Cada cuánto se recertifica?</summary>
+            <p>Cada 4 años, mediante examen o puntaje curricular.</p>
+          </details>
+          <details class="faq-item">
+            <summary><i class="fas fa-stamp"></i> ¿Qué validez tiene el certificado?</summary>
+            <p>Vigencia nacional avalada por CONACEM y reconocida por instituciones de salud.</p>
+          </details>
+          <details class="faq-item">
+            <summary><i class="fas fa-download"></i> ¿Cómo obtengo la guía de estudio?</summary>
+            <p>Descárgala desde la sección Certificaciones.</p>
+          </details>
+          <details class="faq-item">
+            <summary><i class="fas fa-laptop"></i> ¿Puedo realizar el trámite en línea?</summary>
+            <p>Sí, a través del correo oficial y nuestra plataforma de seguimiento.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+       NOSOTROS – ¿QUIÉNES SOMOS?
+  ══════════════════════════════════════════════ -->
+    <section id="nosotros-quienes" class="section">
+      <div class="section-visual"><img
+          src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=520&fit=crop"
+          alt="Imagen institucional CMCN"></div>
+      <div class="section-title">¿Quiénes somos?</div>
+
+      <div class="about-top-grid">
+        <div class="about-values-panel">
+          <div class="about-values-header">
+            <span class="about-mini-badge"><i class="fas fa-landmark"></i> Identidad institucional</span>
+          </div>
+          <div class="about-values-grid">
+            <article class="about-value-card mission-card">
+              <div class="about-value-icon"><i class="fas fa-bullseye"></i></div>
+              <h4>Misión</h4>
+              <p>Llevar a cabo la certificación y recertificación de los neurocirujanos que ejercen en México,
+                garantizando excelencia.</p>
+            </article>
+            <article class="about-value-card vision-card">
+              <div class="about-value-icon"><i class="fas fa-eye"></i></div>
+              <h4>Visión</h4>
+              <p>Ser el órgano evaluador de pares que avale una neurocirugía adecuada, segura y dentro de la ética
+                médica.</p>
+            </article>
+            <article class="about-value-card norm-card">
+              <div class="about-value-icon"><i class="fas fa-scale-balanced"></i></div>
+              <h4>Normatividad</h4>
+              <p>Fundador del Comité Normativo Nacional de Consejos de Especialidades Médicas (CONACEM).</p>
+            </article>
+          </div>
+        </div>
+        <div class="about-media-card">
+          <div class="about-media-header">
+            <span class="about-mini-badge alt"><i class="fas fa-circle-play"></i> Presentación institucional</span>
+          </div>
+          <div class="about-video-frame">
+            <video controls preload="metadata" poster="assets/img/poster-video.JPEG">
+              <source src="assets/media/video-institucional.mp4" type="video/mp4">
+              Tu navegador no soporta la reproducción de video.
+            </video>
+          </div>
+        </div>
+      </div>
+
+      <!-- CÓDIGO DE ÉTICA -->
+      <div class="ethics-section" style="margin-top:1.5rem; margin-bottom:1.5rem;">
+        <div class="ethics-header">
+          <div class="ethics-badge"><i class="fas fa-scale-balanced"></i><span>Código de Ética</span></div>
+          <div class="ethics-heading">
+            <p>Principios que orientan la práctica profesional, la toma de decisiones y el manejo responsable de la
+              información dentro del Consejo.</p>
+          </div>
+          <button id="descargarCodigoEtica" class="ethics-download-btn"><i class="fas fa-download"></i> Descargar
+            PDF</button>
+        </div>
+        <div class="ethics-grid">
+          <div class="ethics-card ethics-card-1" data-value="Integridad">
+            <div class="ethics-icon"><i class="fas fa-shield-alt"></i></div>
+            <h4>Integridad</h4>
+          </div>
+          <div class="ethics-card ethics-card-2" data-value="Transparencia">
+            <div class="ethics-icon"><i class="fas fa-balance-scale"></i></div>
+            <h4>Transparencia</h4>
+          </div>
+          <div class="ethics-card ethics-card-3" data-value="Respeto">
+            <div class="ethics-icon"><i class="fas fa-hand-holding-heart"></i></div>
+            <h4>Respeto</h4>
+          </div>
+          <div class="ethics-card ethics-card-4" data-value="Autonomía">
+            <div class="ethics-icon"><i class="fas fa-brain"></i></div>
+            <h4>Autonomía</h4>
+          </div>
+          <div class="ethics-card ethics-card-5" data-value="Diversidad">
+            <div class="ethics-icon"><i class="fas fa-globe"></i></div>
+            <h4>Diversidad</h4>
+          </div>
+          <div class="ethics-card ethics-card-6" data-value="Confidencialidad">
+            <div class="ethics-icon"><i class="fas fa-lock"></i></div>
+            <h4>Confidencialidad</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin: 1rem 0;">
+        <h3>Línea del tiempo</h3>
+        <div class="timeline">
+          <div class="timeline-item"><strong>1954</strong> – Fundación de la Sociedad Mexicana de Cirugía Neurológica
+            (antecedente del CMCN).</div>
+          <div class="timeline-item"><strong>1965</strong> – Se funda el Consejo Mexicano de Cirugía Neurológica como
+            Asociación Civil.</div>
+          <div class="timeline-item"><strong>1967</strong> – El Consejo comienza a aplicar exámenes de certificación.
+          </div>
+          <div class="timeline-item"><strong>1967-1995</strong> – Se modifica el sistema de evaluación: Algunas materias
+            pasan a formato escrito. Se elimina la evaluación en cirugía general.</div>
+          <div class="timeline-item"><strong>1995</strong> – El CMCN participa como fundador del Comité Normativo
+            Nacional de Consejos de Especialidades Médicas (CONACEM).</div>
+          <div class="timeline-item"><strong>1995</strong> – Se implementa la recertificación con vigencia de 5 años.
+          </div>
+          <div class="timeline-item"><strong>Actualidad</strong> – El CMCN ha evaluado y aprobado a 862 neurocirujanos.
+            Se consolida su estructura con mesa directiva y consejeros vinculados a la enseñanza. Reconociendo múltiples
+            hospitales sede en el país para formación y evaluación.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Documentos y certificados</h3><br>
+        <div style="margin-bottom: 1rem; background: var(--beige-piel); padding: 1rem; border-radius: 24px;">
+          <br>
+          <p><strong><i class="fas fa-file-pdf"></i> Manual de Procedimientos:</strong> Describe paso a paso los
+            procesos de certificación y recertificación.</p>
+          <br>
+          <p><strong><i class="fas fa-file-pdf"></i> Estándares CONACEM:</strong> Criterios de calidad avalados por el
+            Comité Normativo Nacional de Consejos de Especialidades Médicas.</p>
+          <br>
+          <p><strong><i class="fas fa-certificate"></i> Certificado de idoneidad:</strong> Documento oficial que
+            acredita la competencia profesional del neurocirujano ante instituciones de salud, respaldado por el
+            reconocimiento CONACEM.</p>
+        </div>
+        <div class="docs-buttons">
+          <button class="btn-download" id="descargarManual"><i class="fas fa-file-pdf"></i> Manual de
+            Procedimientos</button>
+          <button class="btn-download" id="descargarEstandares"><i class="fas fa-file-pdf"></i> Estándares
+            CONACEM</button>
+          <button class="btn-download" id="descargarHistoriaConacem"><i class="fas fa-file-pdf"></i> Historia
+            CONACEM</button>
+          <button class="btn-download" id="descargarIdoneidad"><i class="fas fa-certificate"></i> Certificado de
+            idoneidad</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+       NOSOTROS – JUNTA DE GOBIERNO
+  ══════════════════════════════════════════════ -->
+    <section id="nosotros-gobierno" class="section">
+      <div class="section-visual"><img
+          src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=520&fit=crop"
+          alt="Junta de Gobierno CMCN"></div>
+      <div class="section-title">Junta de Gobierno</div>
+
+      <!-- Descripción de la Junta de Gobierno con imagen -->
+      <div class="card gobierno-desc-card" style="margin-bottom:1.5rem;">
+        <div class="gobierno-desc-layout">
+          <div class="gobierno-desc-text">
+            <span class="about-mini-badge"><i class="fas fa-landmark"></i> Órgano de Gobierno</span>
+            <h3 style="color:var(--verde-profundo);margin:0.6rem 0 0.8rem;">Junta de Gobierno del CMCN</h3>
+            <p>La Junta de Gobierno es el máximo órgano de dirección del Consejo Mexicano de Cirugía Neurológica. Está integrada por neurocirujanos destacados que, mediante un proceso de elección democrática, asumen la responsabilidad de dirigir, supervisar y garantizar el cumplimiento de los objetivos institucionales del Consejo.</p>
+            <br>
+            <p>Entre sus funciones principales se encuentran: establecer las políticas generales de certificación y recertificación, vigilar la correcta aplicación de los estatutos, representar al Consejo ante CONACEM y otras instancias del sistema de salud, y promover la actualización permanente de los procesos de evaluación conforme a los más altos estándares de calidad.</p>
+          </div>
+          <div class="gobierno-desc-img">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=400&h=500&fit=crop" alt="Junta de Gobierno CMCN">
+          </div>
+        </div>
+      </div>
+
+      <div class="card"
+        style="margin-bottom:1.5rem; background: linear-gradient(135deg,#F7F3E8 0%,#FFFFFF 100%); border:1px solid var(--gris-borde);">
+        <p style="color:var(--verde-profundo);font-weight:800;letter-spacing:0.04em;text-transform:uppercase;"
+          id="gobPeriodoLabel">Periodo 2026 - 2028</p>
+      </div>
+      <div class="mesa-grid" id="listaGobierno"></div>
+
+      <!-- Galería de imágenes -->
+      <div class="card" style="margin-top:1.5rem;">
+        <div class="gallery-header">
+          <span class="about-mini-badge"><i class="fas fa-images"></i> Galería</span>
+          <h3 style="color:var(--verde-profundo);margin:0.6rem 0 0.4rem;">Galería Institucional</h3>
+          <p style="color:#556661;">Imágenes de eventos, ceremonias y actividades del Consejo.</p>
+        </div>
+        <div class="gallery-container">
+          <div class="gallery-main">
+            <img class="gallery-main-img" src="" alt="">
+            <p class="gallery-main-caption"></p>
+          </div>
+          <div class="gallery-thumbs">
+            <button class="gallery-thumb" data-src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=800&h=500&fit=crop" data-caption="Reunión institucional del Consejo">
+              <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=120&h=80&fit=crop" alt="Reunión institucional">
+            </button>
+            <button class="gallery-thumb" data-src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=500&fit=crop" data-caption="Proceso de certificación">
+              <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=120&h=80&fit=crop" alt="Proceso de certificación">
+            </button>
+            <button class="gallery-thumb" data-src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=800&h=500&fit=crop" data-caption="Sede del Consejo">
+              <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=120&h=80&fit=crop" alt="Sede del Consejo">
+            </button>
+            <button class="gallery-thumb" data-src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&h=500&fit=crop" data-caption="Equipo médico especializado">
+              <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=120&h=80&fit=crop" alt="Equipo médico">
+            </button>
+            <button class="gallery-thumb" data-src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=500&fit=crop" data-caption="Actividades académicas">
+              <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=120&h=80&fit=crop" alt="Actividades académicas">
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="previous-list" id="historialGobierno" style="margin-top:1.5rem;">
+        <h4>Juntas directivas anteriores</h4>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+       NOSOTROS – JUNTA DE DIRECTORES
+  ══════════════════════════════════════════════ -->
+    <section id="nosotros-directores" class="section">
+      <div class="section-visual"><img
+          src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&h=520&fit=crop"
+          alt="Junta de Directores CMCN"></div>
+      <div class="section-title">Junta de Directores</div>
+      <div class="card"
+        style="margin-bottom:1.5rem; background: linear-gradient(135deg,#F7F3E8 0%,#FFFFFF 100%); border:1px solid var(--gris-borde);">
+        <p
+          style="color:var(--verde-profundo);font-weight:800;margin-bottom:0.35rem;letter-spacing:0.04em;text-transform:uppercase;">
+          Directorio de neurocirujanos certificados</p>
+        <p style="color:#2c3e2f;">Use el buscador para localizar por nombre o número de certificado.</p>
+      </div>
+      <div class="search-box">
+        <input type="text" id="searchDirectores" placeholder="Buscar por nombre...">
+        <button class="btn-download" id="btnBuscarDirectores">Buscar</button>
+      </div>
+      <div id="listaBuscadorDirectores" class="grid-3"></div>
+    </section>
+
+
+
+    <!-- ══════════════════════════════════════════════
+       CERTIFICACIONES
+  ══════════════════════════════════════════════ -->
+    <section id="certificaciones" class="section">
+      <div class="section-visual"><img
+          src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&h=520&fit=crop"
+          alt="Imagen alusiva a certificaciones"></div>
+      <div class="section-title">Certificaciones</div>
+
+      <!-- ¿QUÉ ES LA CERTIFICACIÓN? -->
+      <div class="card" style="margin-bottom:1.5rem;">
+        <span class="subtitulos"><h3><i class="fas fa-award"></i> ¿Qué es la certificación médica?</h3></span><br>
+        <p>La <strong>certificación médica</strong> es el proceso formal mediante el cual un organismo evaluador
+          independiente, validado por CONACEM, verifica que un médico especialista posee los conocimientos, habilidades
+          y competencias necesarias para ejercer su especialidad conforme a los estándares más actualizados de la
+          medicina. No es simplemente un título académico; la certificación es una evaluación continua que garantiza la
+          vigencia y calidad de la práctica profesional a lo largo del tiempo.</p>
+        <br>
+        <div class="cert-comparison-grid">
+          <div class="cert-compare-yes">
+            <h4><i class="fas fa-check-circle" style="color:#3C746B;"></i> Especialista Certificado</h4>
+            <ul>
+              <li>Ha sido evaluado por un organismo independiente y acreditado por CONACEM.</li>
+              <li>Actualiza periódicamente sus conocimientos mediante el proceso de recertificación.</li>
+              <li>Cumple con estándares formales de práctica clínica reconocidos a nivel nacional.</li>
+              <li>Su competencia es avalada ante instituciones de salud, aseguradoras y pacientes.</li>
+              <li>Está sujeto a un proceso de evaluación por pares que garantiza la objetividad.</li>
+            </ul>
+          </div>
+          <div class="cert-compare-no">
+            <h4><i class="fas fa-times-circle" style="color:#c0392b;"></i> Especialista No Certificado</h4>
+            <ul>
+              <li>No ha pasado por un proceso formal de evaluación externa de sus competencias.</li>
+              <li>No garantiza actualización periódica de conocimientos bajo estándares formales.</li>
+              <li>Las instituciones de salud pueden limitar ciertos privilegios clínicos.</li>
+              <li>Mayor dificultad para acreditarse ante aseguradoras e instituciones públicas.</li>
+              <li>No cuenta con el respaldo de un organismo evaluador reconocido por el Estado.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="subtitulos"><h3>¿Por qué es importante certificarse?</h3></span><br>
+        <p>La medicina cambia constantemente por nuevos protocolos, información, fármacos, técnicas y criterios
+          diagnósticos. La certificación y recertificación validan que el médico concluyó una formación y actualiza sus
+          conocimientos bajo estándares formales, consolidándose como un pilar de confianza en la relación
+          médico-paciente. Este aval no garantiza por sí solo el éxito clínico, pero sí respalda que el especialista
+          cuenta con herramientas para minimizar complicaciones y ofrecer atención basada en evidencia reciente.</p>
+        <div class="benefits-grid">
+          <div class="benefit-item"><i class="fas fa-chart-line"></i><br>Actualización continua</div>
+          <div class="benefit-item"><i class="fas fa-user-md"></i><br>Prestigio profesional</div>
+          <div class="benefit-item"><i class="fas fa-check-circle"></i><br>Confianza y respaldo</div>
+          <div class="benefit-item"><i class="fas fa-building"></i><br>Reconocimiento institucional</div>
+          <div class="benefit-item"><i class="fas fa-globe-americas"></i><br>Mejor proyección profesional</div>
+        </div>
+      </div>
+
+      <!-- DERECHOS DEL PACIENTE -->
+      <div class="card" style="margin-top:1.5rem; margin-bottom:0;">
+        <span class="subtitulos"><h3><i class="fas fa-user-shield"></i> Derechos del paciente en relación con médicos certificados</h3></span>
+        <br>
+        <p style="color:#556661;margin-bottom:1.2rem;">Todo paciente tiene el derecho de conocer el perfil y la vigencia
+          de la certificación de los especialistas que lo atienden. La certificación es una garantía que el propio
+          sistema de salud pone a disposición del paciente.</p>
+        <div class="derechos-grid">
+          <div class="derecho-item"><i class="fas fa-eye"></i>
+            <div><strong>Derecho a la información</strong>
+              <p>A conocer si su médico especialista cuenta con certificación vigente emitida por un organismo
+                reconocido por CONACEM.</p>
+            </div>
+          </div>
+          <div class="derecho-item"><i class="fas fa-id-card"></i>
+            <div><strong>Derecho a verificar</strong>
+              <p>A solicitar el número y vigencia del certificado, así como a verificarlo en el directorio público del
+                CMCN.</p>
+            </div>
+          </div>
+          <div class="derecho-item"><i class="fas fa-sync-alt"></i>
+            <div><strong>Derecho a atención actualizada</strong>
+              <p>A ser atendido por especialistas que mantienen su práctica clínica al día mediante procesos formales de
+                recertificación periódica.</p>
+            </div>
+          </div>
+          <div class="derecho-item"><i class="fas fa-shield-alt"></i>
+            <div><strong>Derecho a estándares formales</strong>
+              <p>A recibir atención evaluada y respaldada institucionalmente, conforme a criterios de calidad
+                reconocidos por el sistema de salud mexicano.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ¿A QUIÉN VA DIRIGIDO? -->
+      <div class="card dirigido-card" style="margin-top:1.5rem;">
+        <h3><i class="fas fa-users"></i> ¿A quién va dirigido cada tipo de examen?</h3>
+        <p style="color:#556661;margin:0.5rem 0 1.2rem;">Selecciona el tipo de examen para conocer el perfil de
+          candidato al que está dirigido.</p>
+        <div class="dirigido-grid">
+          <details class="dirigido-item">
+            <summary><i class="fas fa-graduation-cap"></i> Primera parte – Residentes</summary>
+            <div class="dirigido-body">Dirigido a <strong>residentes de Neurocirugía</strong> que se encuentran en el
+              último año de su formación de posgrado y desean iniciar el proceso de certificación ante el CMCN.</div>
+          </details>
+          <details class="dirigido-item">
+            <summary><i class="fas fa-graduation-cap"></i> Segunda parte – Residentes</summary>
+            <div class="dirigido-body">Dirigido a <strong>residentes que ya aprobaron la primera parte</strong> del
+              examen y deben complementar su proceso de evaluación con la segunda etapa para obtener la certificación.
+            </div>
+          </details>
+          <details class="dirigido-item">
+            <summary><i class="fas fa-user-md"></i> Primera parte – Neurocirujanos graduados</summary>
+            <div class="dirigido-body">Dirigido a <strong>neurocirujanos que ya concluyeron su especialidad</strong> y
+              buscan certificarse por primera vez, pero no son residentes en curso.</div>
+          </details>
+          <details class="dirigido-item">
+            <summary><i class="fas fa-user-md"></i> Segunda parte – Neurocirujanos graduados</summary>
+            <div class="dirigido-body">Dirigido a <strong>neurocirujanos graduados que aprobaron la primera
+                parte</strong> del examen de certificación y deben completar el proceso.</div>
+          </details>
+          <details class="dirigido-item">
+            <summary><i class="fas fa-sync-alt"></i> Recertificación por regularización</summary>
+            <div class="dirigido-body">Dirigido a <strong>neurocirujanos que tienen más de 10 años</strong> de haber
+              terminado la especialidad y no cuentan con certificado vigente. Formato presencial.</div>
+          </details>
+          <details class="dirigido-item">
+            <summary><i class="fas fa-wave-square"></i> Terapia Endovascular Neurológica</summary>
+            <div class="dirigido-body">Dirigido a <strong>neurocirujanos con subespecialidad en Terapia Endovascular
+                Neurológica</strong> que desean obtener la certificación o recertificación en esta subespecialidad.
+            </div>
+          </details>
+          <details class="dirigido-item">
+            <summary><i class="fas fa-baby"></i> Neurocirugía Pediátrica</summary>
+            <div class="dirigido-body">Dirigido a <strong>neurocirujanos con subespecialidad en Neurocirugía
+                Pediátrica</strong> que buscan certificarse o recertificarse en esta área.</div>
+          </details>
+          <details class="dirigido-item">
+            <summary><i class="fas fa-list-check"></i> Recertificación por currículum</summary>
+            <div class="dirigido-body">Dirigido a <strong>neurocirujanos certificados con vigencia próxima a
+                vencer</strong> que desean recertificarse mediante la acumulación de puntos curriculares (educación
+              continua, publicaciones, congresos, etc.) en lugar de examen.</div>
+          </details>
+        </div>
+      </div>
+
+      <!-- TOGGLE CERTIFICADOS / RECERTIFICADOS -->
+      <div class="cert-shell">
+        <div class="cert-toggle">
+          <button class="toggle-btn active" data-cert="certificados">Certificados</button>
+          <button class="toggle-btn" data-cert="recertificados">Recertificados</button>
+        </div>
+
+        <!-- PANEL CERTIFICADOS -->
+        <div id="panelCertificados" class="cert-info-panel active-panel">
+          <div class="cert-feature-layout">
+            <div class="cert-hero-card">
+              <h3>Certificación inicial</h3>
+              <p class="cert-lead">Proceso para neurocirujanos que se certifican por primera vez. Existen dos vías según
+                el perfil del candidato: residentes en formación y neurocirujanos ya graduados.</p>
+              <div class="cert-stat-row">
+                <div class="cert-stat"><span>Requiere</span><strong>Documentación profesional</strong></div>
+                <div class="cert-stat"><span>Incluye</span><strong>Guía de estudio y examen</strong></div>
+                <div class="cert-stat"><span>Entrega</span><strong>Oficina o envío por mensajería</strong></div>
+              </div>
+            </div>
+            <aside class="cert-side-card">
+              <h4>Ruta general del trámite</h4>
+              <ul>
+                <li>Reunir requisitos y validar documentación.</li>
+                <li>Consultar guía de estudio y convocatoria.</li>
+                <li>Presentar evaluación correspondiente.</li>
+                <li>Gestionar entrega o envío del certificado.</li>
+              </ul>
+            </aside>
+          </div>
+
+          <!-- Sub-tabs de certificados -->
+          <div class="subtab-bar" id="subtabCert">
+            <button class="subtab-btn active" data-subtab="cert-residentes">Residentes</button>
+            <button class="subtab-btn" data-subtab="cert-graduados">Neurocirujanos Graduados</button>
+            <button class="subtab-btn" data-subtab="cert-entrega">Entrega / Envío</button>
+          </div>
+
+          <!-- Sub-panel: Residentes -->
+          <div id="cert-residentes" class="subtab-panel active-subtab">
+            <div class="cert-grid-two">
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-list-check"></i> Requisitos – Residentes</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Constancia de residencia médica en Neurocirugía.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Título de Médico Cirujano y cédula profesional.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Currículum con documentación requerida.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Aprobación de ambas partes del examen.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-folder-open"></i> Manuales de examen – Residentes</h4>
+                <div class="cert-resource-grid">
+                  <div class="cert-resource">
+                    <h5>Primera parte</h5>
+                    <p>Manual para residentes que presentan la primera parte del examen de certificación.</p>
+                    <button class="btn-download" data-doc="manualResidentesP1"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                  <div class="cert-resource">
+                    <h5>Segunda parte</h5>
+                    <p>Manual para residentes que presentan la segunda parte del examen.</p>
+                    <button class="btn-download" data-doc="manualResidentesP2"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                </div>
+                <div class="cert-resource-grid" style="margin-top:0.8rem;">
+                  <div class="cert-resource">
+                    <h5>Convocatoria</h5>
+                    <p>Fechas, lineamientos y requisitos generales del proceso.</p>
+                    <button class="btn-download" data-doc="convocatoria"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                  <div class="cert-resource">
+                    <h5>Guía de estudio</h5>
+                    <p>Referencia para organizar la preparación académica.</p>
+                    <button class="btn-download" data-doc="guia"><i class="fas fa-download"></i> Descargar</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-panel: Graduados -->
+          <div id="cert-graduados" class="subtab-panel">
+            <div class="cert-grid-two">
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-list-check"></i> Requisitos – Neurocirujanos Graduados</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Título de Especialista en Neurocirugía.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Cédula profesional de especialidad.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Currículum con la documentación solicitada.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Aprobación del examen teórico-práctico.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-folder-open"></i> Manuales de examen – Graduados</h4>
+                <div class="cert-resource-grid">
+                  <div class="cert-resource">
+                    <h5>Primera parte</h5>
+                    <p>Manual para neurocirujanos graduados – primera parte del examen.</p>
+                    <button class="btn-download" data-doc="manualGraduadosP1"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                  <div class="cert-resource">
+                    <h5>Segunda parte</h5>
+                    <p>Manual para neurocirujanos graduados – segunda parte del examen.</p>
+                    <button class="btn-download" data-doc="manualGraduadosP2"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                </div>
+                <div class="cert-resource-grid" style="margin-top:0.8rem;">
+                  <div class="cert-resource">
+                    <h5>Requisitos</h5>
+                    <p>Resumen descargable de los puntos esenciales para iniciar el trámite.</p>
+                    <button class="btn-download" data-doc="requisitos"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                  <div class="cert-resource">
+                    <h5>Guía de estudio</h5>
+                    <p>Referencia para organizar la preparación académica del examen.</p>
+                    <button class="btn-download" data-doc="guia"><i class="fas fa-download"></i> Descargar</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sub-panel: Entrega / Envío -->
+          <div id="cert-entrega" class="subtab-panel">
+            <div class="cert-grid-two">
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-building"></i> Entrega de certificación</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="far fa-id-card"></i>
+                    <div>Acudir a las instalaciones con copia tamaño carta de identificación oficial (INE o pasaporte).
+                    </div>
+                  </div>
+                  <div class="cert-list-item"><i class="far fa-clock"></i>
+                    <div>Horario de oficina: lunes a viernes de 9:00 a 17:00 horas.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-user-check"></i>
+                    <div>Si recoge otra persona, debe presentarse carta poder e identificaciones para corroboración.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-truck"></i> Envío de certificación</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="fas fa-money-check"></i>
+                    <div>Si requiere envío, deberá realizar pago por servicio de mensajería y validar antes que el
+                      certificado esté listo.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-receipt"></i>
+                    <div>En transferencias o depósitos, el recibo debe incluir nombre y apellido en el concepto para su
+                      validación.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-envelope"></i>
+                    <div>Enviar comprobante, dirección completa y teléfono al correo institucional del Consejo.</div>
+                  </div>
+                </div>
+                <div class="cert-note"><strong>Nota:</strong> El pago tiene vigencia de 12 meses para completar el
+                  trámite. Si no se presentan los requisitos indicados, no podrá entregarse el certificado.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL RECERTIFICADOS -->
+        <div id="panelRecertificados" class="cert-info-panel">
+          <div class="cert-feature-layout">
+            <div class="cert-hero-card">
+              <h3>Recertificación</h3>
+              <p class="cert-lead">Proceso para neurocirujanos con certificado próximo a vencer. Existen diversas vías
+                según la especialidad y la modalidad (examen o currículum).</p>
+              <div class="cert-stat-row">
+                <div class="cert-stat"><span>Opciones</span><strong>Currículum o examen</strong></div>
+                <div class="cert-stat"><span>Apoyo</span><strong>Guía de puntaje y estudio</strong></div>
+                <div class="cert-stat"><span>Entrega</span><strong>Mismo esquema de oficina o mensajería</strong></div>
+              </div>
+            </div>
+            <aside class="cert-side-card">
+              <h4>Puntos clave</h4>
+              <ul>
+                <li>Ruta por puntaje curricular.</li>
+                <li>Ruta por examen cuando aplique.</li>
+                <li>Documentación y validación del trámite.</li>
+                <li>Indicaciones de entrega y envío.</li>
+                <li>El período de vigencia para la recertificación es de <strong>5 años</strong>.</li>
+                <li>La comunicación de resultados será mediante <strong>correo electrónico</strong>.</li>
+              </ul>
+            </aside>
+          </div>
+
+          <!-- Sub-tabs de recertificados -->
+          <div class="subtab-bar" id="subtabRecert">
+            <button class="subtab-btn active" data-subtab="recert-regularizacion">Por Regularización</button>
+            <button class="subtab-btn" data-subtab="recert-recertificacion">Por Recertificación</button>
+            <button class="subtab-btn" data-subtab="recert-endovascular">Endovascular</button>
+            <button class="subtab-btn" data-subtab="recert-pediatrica">Pediátrica</button>
+            <button class="subtab-btn" data-subtab="recert-curriculum">Por Currículum</button>
+            <button class="subtab-btn" data-subtab="recert-entrega">Entrega / Envío</button>
+          </div>
+
+          <!-- Regularización -->
+          <div id="recert-regularizacion" class="subtab-panel active-subtab">
+            <div class="cert-grid-two">
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-list-check"></i> Requisitos – Regularización</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Más de 10 años de haber terminado la especialidad.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Cédula profesional de especialidad vigente.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Documentación solicitada en la convocatoria.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Aprobación del examen de regularización (formato presencial).</div>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-file-arrow-down"></i> Manual de recertificación por regularización</h4>
+                <div class="cert-resource-grid">
+                  <div class="cert-resource">
+                    <h5>Manual de examen</h5>
+                    <p>Guía oficial para el examen de recertificación por regularización.</p>
+                    <button class="btn-download" data-doc="manualRecertRegularizacion"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                  <div class="cert-resource">
+                    <h5>Convocatoria</h5>
+                    <p>Información general del proceso de recertificación.</p>
+                    <button class="btn-download" data-doc="convocatoriaRecert"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+                    <!-- Por recertificación -->
+          <div id="recert-recertificacion" class="subtab-panel">
+            <div class="cert-grid-two">
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-list-check"></i> Requisitos – Recertificación</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Más de 10 años de haber terminado la especialidad.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Cédula profesional de especialidad vigente.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Documentación solicitada en la convocatoria.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Aprobación del examen de regularización (formato presencial).</div>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-file-arrow-down"></i> Manual de recertificación</h4>
+                <div class="cert-resource-grid">
+                  <div class="cert-resource">
+                    <h5>Manual de examen</h5>
+                    <p>Guía oficial para el examen de recertificación.</p>
+                    <button class="btn-download" data-doc="manualRecertExamen"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                  <div class="cert-resource">
+                    <h5>Convocatoria</h5>
+                    <p>Información general del proceso de recertificación.</p>
+                    <button class="btn-download" data-doc="convocatoriaRecert"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Endovascular -->
+          <div id="recert-endovascular" class="subtab-panel">
+            <div class="cert-grid-two">
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-list-check"></i> Requisitos – Terapia Endovascular Neurológica</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Certificado vigente en Cirugía Neurológica.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Constancia de formación en Terapia Endovascular Neurológica.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Documentación complementaria indicada en el manual.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-file-arrow-down"></i> Manual – Terapia Endovascular Neurológica</h4>
+                <div class="cert-resource-grid">
+                  <div class="cert-resource">
+                    <h5>Manual para el sustentante</h5>
+                    <p>Guía oficial para el examen de certificación/recertificación en Terapia Endovascular Neurológica.
+                    </p>
+                    <button class="btn-download" data-doc="manualEndovascularSustentante"><i
+                        class="fas fa-download"></i> Descargar</button>
+                  </div>
+                  <div class="cert-resource">
+                    <h5>Manual curricular</h5>
+                    <p>Guía de puntos curriculares para recertificación en T.E.N.</p>
+                    <button class="btn-download" data-doc="manualCurriculumEndovascular"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pediátrica -->
+          <div id="recert-pediatrica" class="subtab-panel">
+            <div class="cert-grid-two">
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-list-check"></i> Requisitos – Neurocirugía Pediátrica</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Certificado vigente en Cirugía Neurológica.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Constancia de formación en Neurocirugía Pediátrica.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Documentación complementaria indicada en el manual.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-file-arrow-down"></i> Manual – Neurocirugía Pediátrica</h4>
+                <div class="cert-resource-grid">
+                  <div class="cert-resource">
+                    <h5>Manual para el sustentante</h5>
+                    <p>Guía oficial para el examen de certificación/recertificación en Neurocirugía Pediátrica.</p>
+                    <button class="btn-download" data-doc="manualPediatricaSustentante"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                  <div class="cert-resource">
+                    <h5>Manual curricular</h5>
+                    <p>Guía de puntos curriculares para recertificación en Neurocirugía Pediátrica.</p>
+                    <button class="btn-download" data-doc="manualCurriculumPediatrica"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Currículum -->
+          <div id="recert-curriculum" class="subtab-panel">
+            <div class="cert-grid-two">
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-list-check"></i> Requisitos – Recertificación por Currículum</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Presentar constancias de educación continua con puntos acumulados.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Documentación de publicaciones, congresos y actividades académicas.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-check"></i>
+                    <div>Revisar la guía de puntaje aplicable a su especialidad.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-file-arrow-down"></i> Manuales de recertificación curricular</h4>
+                <div class="cert-resource-grid">
+                  <div class="cert-resource">
+                    <h5>Cirugía Neurológica</h5>
+                    <p>Sistema de puntos para recertificación en Cirugía Neurológica.</p>
+                    <button class="btn-download" data-doc="manualCurriculumNeurologica"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                  <div class="cert-resource">
+                    <h5>Neurocirugía Pediátrica</h5>
+                    <p>Sistema de puntos para recertificación en Neurocirugía Pediátrica.</p>
+                    <button class="btn-download" data-doc="manualCurriculumPediatrica"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                  <div class="cert-resource">
+                    <h5>Terapia Endovascular</h5>
+                    <p>Sistema de puntos para recertificación en T.E.N.</p>
+                    <button class="btn-download" data-doc="manualCurriculumEndovascular"><i class="fas fa-download"></i>
+                      Descargar</button>
+                  </div>
+                </div>
+                <div style="margin-top:0.9rem;">
+                  <div class="cert-resource-grid">
+                    <div class="cert-resource">
+                      <h5>Guía de puntaje</h5>
+                      <p>Documento de referencia para evaluación curricular.</p>
+                      <button class="btn-download" data-doc="puntaje"><i class="fas fa-download"></i> Descargar</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Entrega / Envío Recertificados -->
+          <div id="recert-entrega" class="subtab-panel">
+            <div class="cert-grid-two">
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-building"></i> Entrega de certificado</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="far fa-id-card"></i>
+                    <div>Acudir a las instalaciones con copia tamaño carta de identificación oficial (INE o pasaporte).
+                    </div>
+                  </div>
+                  <div class="cert-list-item"><i class="far fa-clock"></i>
+                    <div>Horario de oficina: lunes a viernes de 9:00 a 17:00 horas.</div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-user-check"></i>
+                    <div>Si acude una persona ajena al documento, debe existir notificación vía correo, carta poder e
+                      identificaciones correspondientes.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="cert-detail-card">
+                <h4><i class="fas fa-truck"></i> Envío de certificación</h4>
+                <div class="cert-list">
+                  <div class="cert-list-item"><i class="fas fa-money-check"></i>
+                    <div>El envío requiere pago por mensajería y validación previa de que el certificado esté listo.
+                    </div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-receipt"></i>
+                    <div>El comprobante bancario debe incluir nombre y apellido en el concepto para poder validarse.
+                    </div>
+                  </div>
+                  <div class="cert-list-item"><i class="fas fa-envelope"></i>
+                    <div>Se deben enviar comprobante, dirección completa y teléfono de contacto al correo institucional.
+                    </div>
+                  </div>
+                </div>
+                <div class="cert-note"><strong>Nota:</strong> El pago tiene una vigencia de 12 meses para completar el
+                  trámite. Sin los requisitos solicitados no podrá entregarse el certificado.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+       NEUROCIRUJANOS CERTIFICADOS
+  ══════════════════════════════════════════════ -->
+    <section id="neurocirujanos" class="section">
+      <div class="section-visual"><img
+          src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800&h=520&fit=crop"
+          alt="Imagen alusiva a neurocirujanos certificados"></div>
+      <div class="section-title">Neurocirujanos Certificados</div>
+
+      <div class="card"
+        style="margin-bottom: 1.5rem; background: linear-gradient(135deg, #F7F3E8 0%, #FFFFFF 100%); border: 1px solid var(--gris-borde);">
+        <p
+          style="color: var(--verde-profundo); font-weight: 800; margin-bottom: 0.35rem; letter-spacing: 0.04em; text-transform: uppercase;">
+          Directorio integrado</p>
+        <p style="color:#2c3e2f;">Use el buscador para localizar por nombre.</p>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="searchNeuro" placeholder="Buscar por nombre...">
+        <button class="btn-download" id="btnBuscar">Buscar</button>
+      </div>
+
+      <div id="listaNeuro" class="grid-3"></div>
+    </section>
+
+    <!-- MODAL CONTACTO -->
+    <div id="contactModal" class="modal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h3><i class="fas fa-address-card"></i> Contacto CMCN</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Miami 47, Nápoles, Benito Juárez, 03810 Ciudad de México, CDMX, México
+          <button class="copy-btn"
+            data-copy="Miami 47, Nápoles, Benito Juárez, 03810 Ciudad de México, CDMX, México">Copiar</button></p>
+        <p><i class="fas fa-phone-alt"></i> Teléfono oficina: 556 236 7839 <button class="copy-btn"
+            data-copy="556 236 7839">Copiar</button></p>
+        <p><i class="fas fa-phone-alt"></i> Teléfono oficina: 556 236 7840 <button class="copy-btn"
+            data-copy="556 236 7840">Copiar</button></p>
+        <p><i class="fab fa-whatsapp"></i> WhatsApp: 55 2258 8626 <button class="copy-btn"
+            data-copy="55 2258 8626">Copiar</button></p>
+        <p><i class="fas fa-envelope"></i> consejomxcirugianeurologica@cmcn.mx <button class="copy-btn"
+            data-copy="consejomxcirugianeurologica@cmcn.mx">Copiar</button></p>
+        <p><i class="far fa-clock"></i> Horario: Lunes a Viernes 9:00 - 17:00 hrs</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="C:\Users\Latitud 5430\Desktop\CMCN\assets\img\logo.jpeg" alt="Logo CMCN">
+        <p>Consejo Mexicano de Cirugía Neurológica, A.C.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Menú</h4>
+        <a data-section="inicio">Inicio</a>
+        <a data-section="nosotros-quienes">¿Quiénes somos?</a>
+        <a data-section="nosotros-gobierno">Junta de Gobierno</a>
+        <a data-section="nosotros-directores">Junta de Directores</a>
+        <a data-section="certificaciones">Certificaciones</a>
+        <a data-section="neurocirujanos">Neurocirujanos Certificados</a>
+        <a id="footerContactoBtn">Contacto</a>
+      </div>
+
+      <div class="footer-more">
+        <h4>Más información</h4>
+        <a id="footerIdoneidad">Certificado de idoneidad</a>
+        <a id="footerManual">Manual de procedimientos</a>
+        <a id="footerCodigoEtica">Código de ética</a>
+        <a id="footerEstandares">Estándares CONACEM</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p>Ubicación: Miami 47, Nápoles, Benito Juárez, 03810 Ciudad de México, CDMX, México</p>
+        <p>Tel: 556 236 7840</p>
+        <p>Correo: consejomxcirugianeurologica@cmcn.mx</p>
+        <p>Horario 9-17h</p>
+      </div>
+    </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/5522588626" target="_blank" rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span>WhatsApp</span>
+  </a>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>
